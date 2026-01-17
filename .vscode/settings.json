@@ -1,0 +1,13 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python-envs.pythonProjects": [],
+    "files.associations": {
+        ".als.json": "jsonc",
+        "stdio.h": "c",
+        "math.h": "c",
+        "ast.h": "c",
+        "data.h": "c",
+        "data2.h": "c"
+    }
+}
