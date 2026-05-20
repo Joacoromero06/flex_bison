@@ -1,0 +1,10 @@
+My first :enew command
+
+suppose this are commands
+
+config = [
+	pioa = 2 + 2
+	jope = ad
+	tomate = [12]
+	zara = ..
+]
